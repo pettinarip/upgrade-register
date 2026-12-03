@@ -2824,6 +2824,18 @@
         "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/pqcl/2026-12-01_006/transcript_corrected.vtt"
       ],
       "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/pqcl/2026-12-01_006/tldr.json"
+    },
+    {
+      "ref": "p2pnetworking/12",
+      "series": "p2pnetworking",
+      "number": 12,
+      "date": "2026-12-02",
+      "issueUrl": "https://github.com/ethereum/pm/issues/2326",
+      "videoUrl": "https://www.youtube.com/watch?v=1glZeY1ocuE",
+      "transcripts": [
+        "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/p2pnetworking/2026-12-02_012/transcript_corrected.vtt"
+      ],
+      "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/p2pnetworking/2026-12-02_012/tldr.json"
     }
   ]
 }
