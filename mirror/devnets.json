@@ -540,7 +540,7 @@
     {
       "id": "heze-devnet-2",
       "group": "heze",
-      "active": true,
+      "active": false,
       "genesis": "2026-10-20",
       "configUrl": "https://github.com/ethpandaops/heze-devnets/blob/master/network-configs/devnet-2/metadata/config.yaml",
       "specUrl": "https://notes.ethereum.org/@ethpandaops/heze-devnet-2"
