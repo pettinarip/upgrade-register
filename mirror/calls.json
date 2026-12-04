@@ -2848,6 +2848,18 @@
         "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acde/2026-12-03_250/transcript_corrected.vtt"
       ],
       "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acde/2026-12-03_250/tldr.json"
+    },
+    {
+      "ref": "pqcl/7",
+      "series": "pqcl",
+      "number": 7,
+      "date": "2026-12-04",
+      "issueUrl": "https://github.com/ethereum/pm/issues/2333",
+      "videoUrl": "https://www.youtube.com/watch?v=dvLaoYJ0e-A",
+      "transcripts": [
+        "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/pqcl/2026-12-04_007/transcript_corrected.vtt"
+      ],
+      "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/pqcl/2026-12-04_007/tldr.json"
     }
   ]
 }
