@@ -1,0 +1,20 @@
+{
+  "call": "acdt/106",
+  "events": [
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 7709,
+      "stage": "withdrawn",
+      "date": "2026-12-07",
+      "note": "Champion (jsign/Ignacio) withdrew EIP-7709 from Hegota, per the agenda item and his confirmation on the call; Ben Edgington noted that a formal DFI would still need ratification at ACDE.",
+      "source": {
+        "kind": "call",
+        "ref": "acdt/106",
+        "url": "https://github.com/ethereum/pm/issues/2328",
+        "quote": "Ignacio has withdrawn EIP709 from Hegota.",
+        "timestamp": "0:17:23"
+      }
+    }
+  ]
+}
