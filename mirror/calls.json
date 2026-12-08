@@ -2860,6 +2860,19 @@
         "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/pqcl/2026-12-04_007/transcript_corrected.vtt"
       ],
       "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/pqcl/2026-12-04_007/tldr.json"
+    },
+    {
+      "ref": "acdt/106",
+      "series": "acdt",
+      "number": 106,
+      "date": "2026-12-07",
+      "issueUrl": "https://github.com/ethereum/pm/issues/2328",
+      "videoUrl": "https://www.youtube.com/watch?v=NW_6KODyeqY",
+      "transcripts": [
+        "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acdt/2026-12-07_106/transcript_corrected.vtt",
+        "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acdt/2026-12-07_106/transcript_cl.vtt"
+      ],
+      "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acdt/2026-12-07_106/tldr.json"
     }
   ]
 }
