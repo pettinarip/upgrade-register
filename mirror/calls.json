@@ -2897,6 +2897,18 @@
         "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/pqel/2026-12-08_001/transcript_corrected.vtt"
       ],
       "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/pqel/2026-12-08_001/tldr.json"
+    },
+    {
+      "ref": "encryptthemempool/13",
+      "series": "encryptthemempool",
+      "number": 13,
+      "date": "2026-12-09",
+      "issueUrl": "https://github.com/ethereum/pm/issues/2332",
+      "videoUrl": "https://www.youtube.com/watch?v=8lsUr0rfCR0",
+      "transcripts": [
+        "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/encryptthemempool/2026-12-09_013/transcript_corrected.vtt"
+      ],
+      "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/encryptthemempool/2026-12-09_013/tldr.json"
     }
   ]
 }
