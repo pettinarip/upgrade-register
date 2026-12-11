@@ -239,7 +239,7 @@
   },
   "7773": {
     "upgrade": "glamsterdam",
-    "lastSha": "8df5e3ceeb668bbd90522cc6cdbd69c574307981",
+    "lastSha": "b8ced4e56e10f5c335991cde51bbcaf1c264f9ad",
     "membership": {
       "2780": {
         "stage": "scheduled",
@@ -383,8 +383,8 @@
         "timestamp": 1791294816
       },
       "hoodi": {
-        "epoch": null,
-        "timestamp": null
+        "epoch": 143616,
+        "timestamp": 1797361944
       },
       "mainnet": {
         "epoch": null,
@@ -394,7 +394,7 @@
   },
   "8081": {
     "upgrade": "hegota",
-    "lastSha": "25b1952395d99df32f4a540028c48ae5c1b837ec",
+    "lastSha": "c4f09a4fa8e12556072091e93746f3af99767eff",
     "membership": {
       "2488": {
         "stage": "declined",
@@ -442,7 +442,7 @@
         "title": "Anti-correlation attestation penalties"
       },
       "7805": {
-        "stage": "scheduled",
+        "stage": "declined",
         "track": "core",
         "title": "Fork-choice enforced Inclusion Lists (FOCIL)"
       },
@@ -487,7 +487,7 @@
         "title": "Call and Return Opcodes for the EVM"
       },
       "8015": {
-        "stage": "considered",
+        "stage": "scheduled",
         "track": "core",
         "title": "Remove `deposit` and `eth1data` fields"
       },
@@ -527,7 +527,7 @@
         "title": "Frame Transaction"
       },
       "8142": {
-        "stage": "proposed",
+        "stage": "declined",
         "track": "core",
         "title": "Block-in-Blobs (BiB)"
       },
@@ -537,7 +537,7 @@
         "title": "Block Access List Sidecars"
       },
       "8148": {
-        "stage": "proposed",
+        "stage": "considered",
         "track": "core",
         "title": "Custom sweep threshold for validators."
       },
@@ -567,7 +567,7 @@
         "title": "Last-Written Block for Accounts and Slots"
       },
       "8198": {
-        "stage": "considered",
+        "stage": "declined",
         "track": "core",
         "title": "Quick Slots"
       },
@@ -577,7 +577,7 @@
         "title": "EVMification"
       },
       "8205": {
-        "stage": "proposed",
+        "stage": "declined",
         "track": "core",
         "title": "Withdrawal credentials preregistration"
       },
@@ -652,9 +652,9 @@
         "title": "Tapered Issuance Burn"
       },
       "8365": {
-        "stage": "proposed",
+        "stage": "scheduled",
         "track": "core",
-        "title": "BLS withdrawal credential retirement"
+        "title": "Disallow new 0x00 validators"
       },
       "8368": {
         "stage": "proposed",
@@ -682,9 +682,14 @@
         "title": "Top-up Sync"
       },
       "8383": {
-        "stage": "proposed",
+        "stage": "declined",
         "track": "core",
         "title": "Reduce CL Block Retention Window"
+      },
+      "8483": {
+        "stage": "scheduled",
+        "track": "core",
+        "title": "Post-Quantum Material Registration"
       }
     },
     "activations": {

@@ -1379,6 +1379,123 @@
         "url": "https://github.com/ethereum/EIPs/commit/6e69e49a99204fc7686b4975e95a9ac9ddb4fe7a",
         "note": "Update EIP-8081: decisions from ACDC 189"
       }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 7805,
+      "stage": "declined",
+      "date": "2026-12-11",
+      "source": {
+        "kind": "meta-eip",
+        "ref": "c4f09a4",
+        "url": "https://github.com/ethereum/EIPs/commit/c4f09a4fa8e12556072091e93746f3af99767eff",
+        "note": "Update EIP-8081: CL updates post ACDC 193"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8015,
+      "stage": "scheduled",
+      "date": "2026-12-11",
+      "source": {
+        "kind": "meta-eip",
+        "ref": "c4f09a4",
+        "url": "https://github.com/ethereum/EIPs/commit/c4f09a4fa8e12556072091e93746f3af99767eff",
+        "note": "Update EIP-8081: CL updates post ACDC 193"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8142,
+      "stage": "declined",
+      "date": "2026-12-11",
+      "source": {
+        "kind": "meta-eip",
+        "ref": "c4f09a4",
+        "url": "https://github.com/ethereum/EIPs/commit/c4f09a4fa8e12556072091e93746f3af99767eff",
+        "note": "Update EIP-8081: CL updates post ACDC 193"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8148,
+      "stage": "considered",
+      "date": "2026-12-11",
+      "source": {
+        "kind": "meta-eip",
+        "ref": "c4f09a4",
+        "url": "https://github.com/ethereum/EIPs/commit/c4f09a4fa8e12556072091e93746f3af99767eff",
+        "note": "Update EIP-8081: CL updates post ACDC 193"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8198,
+      "stage": "declined",
+      "date": "2026-12-11",
+      "source": {
+        "kind": "meta-eip",
+        "ref": "c4f09a4",
+        "url": "https://github.com/ethereum/EIPs/commit/c4f09a4fa8e12556072091e93746f3af99767eff",
+        "note": "Update EIP-8081: CL updates post ACDC 193"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8205,
+      "stage": "declined",
+      "date": "2026-12-11",
+      "source": {
+        "kind": "meta-eip",
+        "ref": "c4f09a4",
+        "url": "https://github.com/ethereum/EIPs/commit/c4f09a4fa8e12556072091e93746f3af99767eff",
+        "note": "Update EIP-8081: CL updates post ACDC 193"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8365,
+      "stage": "scheduled",
+      "date": "2026-12-11",
+      "source": {
+        "kind": "meta-eip",
+        "ref": "c4f09a4",
+        "url": "https://github.com/ethereum/EIPs/commit/c4f09a4fa8e12556072091e93746f3af99767eff",
+        "note": "Update EIP-8081: CL updates post ACDC 193"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8383,
+      "stage": "declined",
+      "date": "2026-12-11",
+      "source": {
+        "kind": "meta-eip",
+        "ref": "c4f09a4",
+        "url": "https://github.com/ethereum/EIPs/commit/c4f09a4fa8e12556072091e93746f3af99767eff",
+        "note": "Update EIP-8081: CL updates post ACDC 193"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8483,
+      "stage": "scheduled",
+      "date": "2026-12-11",
+      "source": {
+        "kind": "meta-eip",
+        "ref": "c4f09a4",
+        "url": "https://github.com/ethereum/EIPs/commit/c4f09a4fa8e12556072091e93746f3af99767eff",
+        "note": "Update EIP-8081: CL updates post ACDC 193"
+      }
     }
   ]
 }
