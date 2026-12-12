@@ -484,7 +484,7 @@
     {
       "id": "glamsterdam-hsf-1",
       "group": "glamsterdam",
-      "active": true,
+      "active": false,
       "genesis": "2026-12-10",
       "configUrl": "https://github.com/ethpandaops/glamsterdam-devnets/blob/master/network-configs/hsf-1/metadata/config.yaml",
       "specUrl": "https://notes.ethereum.org/@ethpandaops/glamsterdam-hsf-1"
@@ -844,10 +844,18 @@
     {
       "id": "pq-devnet-3",
       "group": "pq",
-      "active": true,
+      "active": false,
       "genesis": "2026-12-10",
       "configUrl": "https://github.com/ethpandaops/pq-devnets/blob/master/network-configs/devnet-3/metadata/config.yaml",
       "specUrl": "https://notes.ethereum.org/@ethpandaops/pq-devnet-3"
+    },
+    {
+      "id": "pq-devnet-4",
+      "group": "pq",
+      "active": true,
+      "genesis": "2026-12-12",
+      "configUrl": "https://github.com/ethpandaops/pq-devnets/blob/master/network-configs/devnet-4/metadata/config.yaml",
+      "specUrl": "https://notes.ethereum.org/@ethpandaops/pq-devnet-4"
     },
     {
       "id": "ssz-devnet-0",
