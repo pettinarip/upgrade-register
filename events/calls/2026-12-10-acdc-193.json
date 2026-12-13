@@ -1,0 +1,64 @@
+{
+  "call": "acdc/193",
+  "events": [
+    {
+      "type": "network.fork",
+      "upgrade": "glamsterdam",
+      "network": "mainnet",
+      "status": "estimated",
+      "forkDate": "2027-01-26",
+      "date": "2026-12-10",
+      "note": "Status quo is the indicative Glamsterdam mainnet date of January 26 (2027) penciled in at the previous ACDE; Lido's request to push it to February 2 was not accepted.",
+      "source": {
+        "kind": "call",
+        "ref": "acdc/193",
+        "url": "https://github.com/ethereum/pm/issues/2322",
+        "quote": "Unless anyone's got anything further to add, then we'll call that a decision to stay with the status quo.",
+        "timestamp": "0:11:23"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 7805,
+      "stage": "declined",
+      "date": "2026-12-10",
+      "note": "Champions had withdrawn support; no new champion stepped in. 7805 was also the Hegota headliner, though the call did not explicitly restate its headliner status.",
+      "source": {
+        "kind": "call",
+        "ref": "acdc/193",
+        "url": "https://github.com/ethereum/pm/issues/2322",
+        "quote": "Calling that 7805 Fork Choice Inclusion List DFI.",
+        "timestamp": "0:34:08"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8365,
+      "stage": "scheduled",
+      "date": "2026-12-10",
+      "source": {
+        "kind": "call",
+        "ref": "acdc/193",
+        "url": "https://github.com/ethereum/pm/issues/2322",
+        "quote": "if we're okay to go ahead, we can SFI 8365 without Barnabas' changes.",
+        "timestamp": "0:56:01"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8383,
+      "stage": "declined",
+      "date": "2026-12-10",
+      "source": {
+        "kind": "call",
+        "ref": "acdc/193",
+        "url": "https://github.com/ethereum/pm/issues/2322",
+        "quote": "Any objection to DFI-ing 8383 reduced EL block retention window?",
+        "timestamp": "0:56:54"
+      }
+    }
+  ]
+}
