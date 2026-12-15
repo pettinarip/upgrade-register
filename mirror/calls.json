@@ -2933,6 +2933,31 @@
         "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/pqcl/2026-12-11_009/transcript_corrected.vtt"
       ],
       "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/pqcl/2026-12-11_009/tldr.json"
+    },
+    {
+      "ref": "acdt/107",
+      "series": "acdt",
+      "number": 107,
+      "date": "2026-12-14",
+      "issueUrl": "https://github.com/ethereum/pm/issues/2342",
+      "videoUrl": "https://www.youtube.com/watch?v=qFiHODLv-yQ",
+      "transcripts": [
+        "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acdt/2026-12-14_107/transcript_corrected.vtt",
+        "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acdt/2026-12-14_107/transcript_cl.vtt"
+      ],
+      "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acdt/2026-12-14_107/tldr.json"
+    },
+    {
+      "ref": "rpcstandards/40",
+      "series": "rpcstandards",
+      "number": 40,
+      "date": "2026-12-14",
+      "issueUrl": "https://github.com/ethereum/pm/issues/2347",
+      "videoUrl": "https://www.youtube.com/watch?v=g-WFcNwGJLc",
+      "transcripts": [
+        "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/rpcstandards/2026-12-14_040/transcript_corrected.vtt"
+      ],
+      "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/rpcstandards/2026-12-14_040/tldr.json"
     }
   ]
 }

@@ -92,7 +92,7 @@
     {
       "id": "bogota-devnet-2",
       "group": "bogota",
-      "active": true,
+      "active": false,
       "genesis": "2026-10-29",
       "configUrl": "https://github.com/ethpandaops/bogota-devnets/blob/master/network-configs/devnet-2/metadata/config.yaml",
       "specUrl": "https://notes.ethereum.org/@ethpandaops/bogota-devnet-2"
@@ -100,7 +100,7 @@
     {
       "id": "daisugi-devnet-0",
       "group": "daisugi",
-      "active": true,
+      "active": false,
       "genesis": "2026-11-18",
       "configUrl": "https://github.com/ethpandaops/daisugi-devnets/blob/master/network-configs/devnet-0/metadata/config.yaml",
       "specUrl": "https://notes.ethereum.org/@ethpandaops/daisugi-devnet-0"
@@ -530,6 +530,14 @@
       "specUrl": "https://notes.ethereum.org/@ethpandaops/glamsterdam-sepsf-2"
     },
     {
+      "id": "hegota-devnet-0",
+      "group": "hegota",
+      "active": true,
+      "genesis": "2026-12-14",
+      "configUrl": "https://github.com/ethpandaops/hegota-devnets/blob/master/network-configs/devnet-0/metadata/config.yaml",
+      "specUrl": "https://notes.ethereum.org/@ethpandaops/hegota-devnet-0"
+    },
+    {
       "id": "heze-devnet-0",
       "group": "heze",
       "active": false,
@@ -828,7 +836,7 @@
     {
       "id": "pq-devnet-1",
       "group": "pq",
-      "active": true,
+      "active": false,
       "genesis": "2026-11-27",
       "configUrl": "https://github.com/ethpandaops/pq-devnets/blob/master/network-configs/devnet-1/metadata/config.yaml",
       "specUrl": "https://notes.ethereum.org/@ethpandaops/pq-devnet-1"
@@ -852,7 +860,7 @@
     {
       "id": "pq-devnet-4",
       "group": "pq",
-      "active": true,
+      "active": false,
       "genesis": "2026-12-12",
       "configUrl": "https://github.com/ethpandaops/pq-devnets/blob/master/network-configs/devnet-4/metadata/config.yaml",
       "specUrl": "https://notes.ethereum.org/@ethpandaops/pq-devnet-4"
