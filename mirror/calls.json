@@ -2958,6 +2958,42 @@
         "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/rpcstandards/2026-12-14_040/transcript_corrected.vtt"
       ],
       "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/rpcstandards/2026-12-14_040/tldr.json"
+    },
+    {
+      "ref": "one-off-2343/1",
+      "series": "one-off-2343",
+      "number": 1,
+      "date": "2026-12-15",
+      "issueUrl": "https://github.com/ethereum/pm/issues/2343",
+      "videoUrl": "https://www.youtube.com/watch?v=p0TJ1uDb5Pk",
+      "transcripts": [
+        "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/one-off-2343/2026-12-15_001/transcript_corrected.vtt"
+      ],
+      "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/one-off-2343/2026-12-15_001/tldr.json"
+    },
+    {
+      "ref": "pqcl/10",
+      "series": "pqcl",
+      "number": 10,
+      "date": "2026-12-15",
+      "issueUrl": "https://github.com/ethereum/pm/issues/2344",
+      "videoUrl": "https://www.youtube.com/watch?v=r3ADlFY67f0",
+      "transcripts": [
+        "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/pqcl/2026-12-15_010/transcript_corrected.vtt"
+      ],
+      "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/pqcl/2026-12-15_010/tldr.json"
+    },
+    {
+      "ref": "p2pnetworking/13",
+      "series": "p2pnetworking",
+      "number": 13,
+      "date": "2026-12-16",
+      "issueUrl": "https://github.com/ethereum/pm/issues/2340",
+      "videoUrl": "https://www.youtube.com/watch?v=vqCroIwTSNQ",
+      "transcripts": [
+        "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/p2pnetworking/2026-12-16_013/transcript_corrected.vtt"
+      ],
+      "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/p2pnetworking/2026-12-16_013/tldr.json"
     }
   ]
 }

@@ -111,6 +111,20 @@
         "ref": "eth-clients/hoodi/metadata/config.yaml",
         "url": "https://github.com/eth-clients/hoodi/blob/main/metadata/config.yaml"
       }
+    },
+    {
+      "type": "network.fork",
+      "upgrade": "glamsterdam",
+      "network": "hoodi",
+      "status": "activated",
+      "forkDate": "2026-12-15",
+      "epoch": 143616,
+      "date": "2026-12-15",
+      "source": {
+        "kind": "config",
+        "ref": "eth-clients/hoodi/metadata/config.yaml",
+        "url": "https://github.com/eth-clients/hoodi/blob/main/metadata/config.yaml"
+      }
     }
   ]
 }
