@@ -1,0 +1,22 @@
+{
+  "call": "acdt/107",
+  "events": [
+    {
+      "type": "network.fork",
+      "upgrade": "glamsterdam",
+      "network": "mainnet",
+      "status": "agreed",
+      "forkDate": "2027-01-26",
+      "epoch": 505600,
+      "date": "2026-12-14",
+      "note": "Recap of the ACDC 193 decision; the spoken \"January 27th\" was corrected on the call by Barnabas (\"26th, not 27th\") and the agenda gives Jan 26, 2027, epoch 505,600.",
+      "source": {
+        "kind": "call",
+        "ref": "acdt/107",
+        "url": "https://github.com/ethereum/pm/issues/2342",
+        "quote": "it was decided last ACDC, on Thursday, that the date for Ethereum mainnet upgrade will not be, will not be pushed back, and Glamsterdam will fork on January 27th, next year at 23.",
+        "timestamp": "0:20:37"
+      }
+    }
+  ]
+}
