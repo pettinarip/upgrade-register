@@ -2994,6 +2994,18 @@
         "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/p2pnetworking/2026-12-16_013/transcript_corrected.vtt"
       ],
       "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/p2pnetworking/2026-12-16_013/tldr.json"
+    },
+    {
+      "ref": "acde/251",
+      "series": "acde",
+      "number": 251,
+      "date": "2026-12-17",
+      "issueUrl": "https://github.com/ethereum/pm/issues/2336",
+      "videoUrl": "https://youtube.com/watch?v=5zvvIdZe5fw",
+      "transcripts": [
+        "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acde/2026-12-17_251/transcript_corrected.vtt"
+      ],
+      "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acde/2026-12-17_251/tldr.json"
     }
   ]
 }

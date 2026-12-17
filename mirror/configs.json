@@ -34,6 +34,11 @@
           "epoch": 411392,
           "forkDate": "2025-12-03",
           "activated": true
+        },
+        "glamsterdam": {
+          "epoch": 505600,
+          "forkDate": "2027-01-26",
+          "activated": false
         }
       }
     },

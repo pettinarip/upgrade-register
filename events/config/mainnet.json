@@ -335,6 +335,20 @@
         "ref": "ethereum/pm/all-forks.json",
         "url": "https://github.com/ethereum/pm/blob/master/all-forks.json"
       }
+    },
+    {
+      "type": "network.fork",
+      "upgrade": "glamsterdam",
+      "network": "mainnet",
+      "status": "agreed",
+      "forkDate": "2027-01-26",
+      "epoch": 505600,
+      "date": "2026-12-17",
+      "source": {
+        "kind": "config",
+        "ref": "ethereum/consensus-specs/configs/mainnet.yaml",
+        "url": "https://github.com/ethereum/consensus-specs/blob/master/configs/mainnet.yaml"
+      }
     }
   ]
 }
