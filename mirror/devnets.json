@@ -658,6 +658,14 @@
       "specUrl": "https://notes.ethereum.org/@ethpandaops/nft-devnet-10"
     },
     {
+      "id": "orb-devnet-0",
+      "group": "ethereum",
+      "active": true,
+      "genesis": null,
+      "configUrl": null,
+      "specUrl": "https://notes.ethereum.org/@ethpandaops/orb-devnet-0"
+    },
+    {
       "id": "pectra-devnet-0",
       "group": "pectra",
       "active": false,
@@ -824,6 +832,54 @@
       "genesis": "2026-02-18",
       "configUrl": "https://github.com/ethpandaops/perf-devnets/blob/master/network-configs/devnet-3/metadata/config.yaml",
       "specUrl": "https://notes.ethereum.org/@ethpandaops/perf-devnet-3"
+    },
+    {
+      "id": "pilot-devnet-0",
+      "group": "ethereum",
+      "active": false,
+      "genesis": null,
+      "configUrl": null,
+      "specUrl": "https://notes.ethereum.org/@ethpandaops/pilot-devnet-0"
+    },
+    {
+      "id": "pilot-devnet-1",
+      "group": "ethereum",
+      "active": false,
+      "genesis": null,
+      "configUrl": null,
+      "specUrl": "https://notes.ethereum.org/@ethpandaops/pilot-devnet-1"
+    },
+    {
+      "id": "pilot-devnet-2",
+      "group": "ethereum",
+      "active": false,
+      "genesis": null,
+      "configUrl": null,
+      "specUrl": "https://notes.ethereum.org/@ethpandaops/pilot-devnet-2"
+    },
+    {
+      "id": "pilot-devnet-3",
+      "group": "ethereum",
+      "active": true,
+      "genesis": null,
+      "configUrl": null,
+      "specUrl": "https://notes.ethereum.org/@ethpandaops/pilot-devnet-3"
+    },
+    {
+      "id": "pilot-devnet-4",
+      "group": "ethereum",
+      "active": false,
+      "genesis": null,
+      "configUrl": null,
+      "specUrl": "https://notes.ethereum.org/@ethpandaops/pilot-devnet-4"
+    },
+    {
+      "id": "pilot-devnet-5",
+      "group": "ethereum",
+      "active": false,
+      "genesis": null,
+      "configUrl": null,
+      "specUrl": "https://notes.ethereum.org/@ethpandaops/pilot-devnet-5"
     },
     {
       "id": "pq-devnet-0",
