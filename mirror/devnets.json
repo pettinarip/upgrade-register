@@ -860,7 +860,7 @@
     {
       "id": "pilot-devnet-3",
       "group": "ethereum",
-      "active": true,
+      "active": false,
       "genesis": null,
       "configUrl": null,
       "specUrl": "https://notes.ethereum.org/@ethpandaops/pilot-devnet-3"

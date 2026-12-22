@@ -81,6 +81,12 @@
         8246,
         8282
       ]
+    },
+    "hegota": {
+      "url": "https://github.com/ethereum/execution-specs/blob/forks/bogota/src/ethereum/forks/bogota/__init__.py",
+      "eips": [
+        8141
+      ]
     }
   }
 }
