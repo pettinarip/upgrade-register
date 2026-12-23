@@ -1,0 +1,363 @@
+{
+  "call": "acde/251",
+  "events": [
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8148,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, I'm not hearing anyone wanting to keep this in Hegota, so I will declare that a decision. We will DFI 8148 for Hegota.",
+        "timestamp": "0:24:31"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 7851,
+      "stage": "scheduled",
+      "date": "2026-12-17",
+      "note": "Refers to EIP-7851 SETSELFDELEGATE, reversing its earlier DFI; the ask was stated at 0:41:50 as 'The third one, 7851 ... before moving it to SFI'.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "with Ben's blessings, which is always good to have on anything in life, but in particular on EIPs, I would hereby move it to… I hereby move it to SFI",
+        "timestamp": "0:42:15"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8151,
+      "stage": "scheduled",
+      "date": "2026-12-17",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "No? Okay, then also hereby move it to SFI, and I just want to explicitly call this one out 8151",
+        "timestamp": "0:42:39"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8163,
+      "stage": "scheduled",
+      "track": "informational",
+      "date": "2026-12-17",
+      "note": "Closed at 0:44:24 with 'Okay, then hereby SFI'd.'",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "is there anyone on this call that would object to SFI-ing 8163 as an informational EIP only?",
+        "timestamp": "0:44:07"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8116,
+      "stage": "proposed",
+      "date": "2026-12-17",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "I would say slightly adjusted about this action here would be to keep 8116, move it from CFI to PFI,",
+        "timestamp": "1:30:36"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 4758,
+      "stage": "proposed",
+      "date": "2026-12-17",
+      "note": "'This one' is EIP-4758 Deactivate SELFDESTRUCT, pulled out of the bulk DFI and kept at PFI after Maria Silva's objection; proposed at 1:42:18 as 'move the self-destruct removal to PFI instead of DFI'.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "because it's much easier to just then DFI next week, so let's keep this one as PFI as well. So, quick adjustment to the decision just now, 20 DFI",
+        "timestamp": "1:44:59"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 3298,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08; final tally became 20 DFI after EIP-4758 was also kept at PFI.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 5920,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 7668,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 7709,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 7906,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 7979,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8077,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8131,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8250,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8253,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8272,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8279,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8298,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8360,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 7907,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08 ('7907 meter contact code size').",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8173,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08 ('8173 EVM control flow, which anyway was only an informational EIP').",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8368,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08 ('8368 CPSB recalibration').",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 8372,
+      "stage": "declined",
+      "date": "2026-12-17",
+      "note": "Part of the bulk DFI list read out at 1:24:42–1:26:08 ('8372, normalized state gas limit').",
+      "source": {
+        "kind": "call",
+        "ref": "acde/251",
+        "url": "https://github.com/ethereum/pm/issues/2336",
+        "quote": "Okay, then hereby, 21 DFI decisions and 1 PFI decision. Made.",
+        "timestamp": "1:39:21"
+      }
+    }
+  ]
+}
