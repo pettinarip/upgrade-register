@@ -1,0 +1,52 @@
+{
+  "call": "acde/250",
+  "events": [
+    {
+      "type": "network.fork",
+      "upgrade": "glamsterdam",
+      "network": "mainnet",
+      "status": "estimated",
+      "forkDate": "2027-01-26",
+      "epoch": 505600,
+      "date": "2026-12-03",
+      "note": "No objections were raised; Ansgar closed it as a penciled-in target, with final confirmation conditional on the Hoodi fork on Dec 15 going well.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/250",
+        "url": "https://github.com/ethereum/pm/issues/2316",
+        "quote": "And for the mainnet, I would like to propose that, we pencil in a day for mainnet in the end of January, specifically on the 26th of January, for epoch 505600.",
+        "timestamp": "0:10:57"
+      }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 7805,
+      "stage": "withdrawn",
+      "date": "2026-12-03",
+      "note": "Champion (soispoke/Thomas, with Jihoon) withdrawing support. All six EL teams were polled and favoured removal, but the formal DFI decision was explicitly left to ACDC next week.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/250",
+        "url": "https://github.com/ethereum/pm/issues/2316",
+        "quote": "Today we have decided to withdraw our support for FOCIL as a headliner for Hegota.",
+        "timestamp": "0:15:28"
+      }
+    },
+    {
+      "type": "upgrade.deadline",
+      "upgrade": "hegota",
+      "stage": "scheduled",
+      "deadline": "2026-12-17",
+      "date": "2026-12-03",
+      "note": "Two weeks from this call is ACDE 251 on 2026-12-17, by which the full Hegota EL scope (SFI/DFI for every EIP) is to be finalised.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/250",
+        "url": "https://github.com/ethereum/pm/issues/2316",
+        "quote": "a two-week sprint, and make a final Hegota scope decision in exactly two weeks from now",
+        "timestamp": "1:39:15"
+      }
+    }
+  ]
+}
