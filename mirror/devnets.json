@@ -660,7 +660,7 @@
     {
       "id": "orb-devnet-0",
       "group": "ethereum",
-      "active": true,
+      "active": false,
       "genesis": null,
       "configUrl": null,
       "specUrl": "https://notes.ethereum.org/@ethpandaops/orb-devnet-0"
