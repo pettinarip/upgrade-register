@@ -3003,6 +3003,19 @@
         "url": "https://github.com/ethereum/EIPs/commit/f3de103bc6eb82d2780e051e50d47a92aac45b40",
         "note": "Update EIP-7773: Add EIP-7495 and EIP-7916 to Glamsterdam"
       }
+    },
+    {
+      "type": "eip.stage",
+      "upgrade": "glamsterdam",
+      "eip": 8560,
+      "stage": "scheduled",
+      "date": "2026-12-28",
+      "source": {
+        "kind": "meta-eip",
+        "ref": "38758e0",
+        "url": "https://github.com/ethereum/EIPs/commit/38758e0cb0172d2dd7d55ec37ec92b8b94ed2e32",
+        "note": "Update EIP-7773: Add EIP-8560 to Glamsterdam"
+      }
     }
   ]
 }

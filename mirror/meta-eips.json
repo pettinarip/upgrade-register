@@ -239,7 +239,7 @@
   },
   "7773": {
     "upgrade": "glamsterdam",
-    "lastSha": "b8ced4e56e10f5c335991cde51bbcaf1c264f9ad",
+    "lastSha": "38758e0cb0172d2dd7d55ec37ec92b8b94ed2e32",
     "membership": {
       "2780": {
         "stage": "scheduled",
@@ -375,6 +375,11 @@
         "stage": "scheduled",
         "track": "core",
         "title": "Builder Execution Requests"
+      },
+      "8560": {
+        "stage": "scheduled",
+        "track": "core",
+        "title": "Temporarily Disable Attester Slashings"
       }
     },
     "activations": {

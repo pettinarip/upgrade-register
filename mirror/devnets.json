@@ -666,6 +666,14 @@
       "specUrl": "https://notes.ethereum.org/@ethpandaops/orb-devnet-0"
     },
     {
+      "id": "orb-devnet-1",
+      "group": "ethereum",
+      "active": true,
+      "genesis": null,
+      "configUrl": null,
+      "specUrl": "https://notes.ethereum.org/@ethpandaops/orb-devnet-1"
+    },
+    {
       "id": "pectra-devnet-0",
       "group": "pectra",
       "active": false,
