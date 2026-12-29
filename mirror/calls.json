@@ -3056,6 +3056,18 @@
         "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acdt/2026-12-28_109/transcript_cl.vtt"
       ],
       "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acdt/2026-12-28_109/tldr.json"
+    },
+    {
+      "ref": "acde/252",
+      "series": "acde",
+      "number": 252,
+      "date": "2026-12-29",
+      "issueUrl": "https://github.com/ethereum/pm/issues/2353",
+      "videoUrl": "https://youtube.com/watch?v=zRsJqvyQwfc",
+      "transcripts": [
+        "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acde/2026-12-29_252/transcript_corrected.vtt"
+      ],
+      "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acde/2026-12-29_252/tldr.json"
     }
   ]
 }

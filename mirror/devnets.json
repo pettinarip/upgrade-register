@@ -538,6 +538,14 @@
       "specUrl": "https://notes.ethereum.org/@ethpandaops/hegota-devnet-0"
     },
     {
+      "id": "hegota-devnet-1",
+      "group": "ethereum",
+      "active": true,
+      "genesis": null,
+      "configUrl": null,
+      "specUrl": "https://notes.ethereum.org/@ethpandaops/hegota-devnet-1"
+    },
+    {
       "id": "heze-devnet-0",
       "group": "heze",
       "active": false,
