@@ -1,0 +1,20 @@
+{
+  "call": "acde/252",
+  "events": [
+    {
+      "type": "eip.stage",
+      "upgrade": "hegota",
+      "eip": 4758,
+      "stage": "declined",
+      "date": "2026-12-29",
+      "note": "The call chose between EIP-4758 (full SELFDESTRUCT deactivation) and the alternative PR that only forbids self-destructing tx.sender in frame transactions; the alternative was locked in, so EIP-4758 is out of the frames fork.",
+      "source": {
+        "kind": "call",
+        "ref": "acde/252",
+        "url": "https://github.com/ethereum/pm/issues/2353",
+        "quote": "Okay, yes, then let's, go ahead with this PR, and basically, yeah. So, for anyone listening, we are not fully removing self-destruct in this fork after all.",
+        "timestamp": "1:18:56"
+      }
+    }
+  ]
+}
