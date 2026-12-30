@@ -3068,6 +3068,18 @@
         "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acde/2026-12-29_252/transcript_corrected.vtt"
       ],
       "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/acde/2026-12-29_252/tldr.json"
+    },
+    {
+      "ref": "one-off-2361/1",
+      "series": "one-off-2361",
+      "number": 1,
+      "date": "2026-12-30",
+      "issueUrl": "https://github.com/ethereum/pm/issues/2361",
+      "videoUrl": "https://www.youtube.com/watch?v=rMUqYYqpmmg",
+      "transcripts": [
+        "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/one-off-2361/2026-12-30_001/transcript_corrected.vtt"
+      ],
+      "tldr": "https://raw.githubusercontent.com/ethereum/pm/master/.github/ACDbot/artifacts/one-off-2361/2026-12-30_001/tldr.json"
     }
   ]
 }
